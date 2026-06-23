@@ -1,0 +1,9 @@
+backend/.env
+backend/.venv/
+backend/.venv-runtime/
+backend/cafe_shop.db
+backend/app/__pycache__/
+backend/.pip-cache/
+frontend/node_modules/
+frontend/dist/
+frontend/.npm-cache/
